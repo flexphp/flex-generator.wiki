@@ -4,3 +4,4 @@ This system use spreed-sheet (´.xlsx´ or ´.ods´) as setup for you applicatio
 
 - [How it works](How-it-works)
 - [Configuration](Configuration)
+    - [Constraints](Constraints)
