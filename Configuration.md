@@ -11,7 +11,7 @@ Options in each page in books are:
 | __Type__        | text          | Input Type used in [HTML forms](https://symfony.com/doc/current/reference/forms/types.html "Input Types for HTML"), [Commands](https://symfony.com/doc/current/console/input.html "Input Types for Command") and API/WS. |
 | __Label__       | Name          | Label for input, it's used when data is show to "End User".|
 | __Default__     | None          | Default value for input in _create (C)_ context. |
-| __Constraints__ | None          | [Contraints](http://parsleyjs.org/doc/index.html#validators "Rules Available") applied for input in _create (C)_ and _update (U)_ context. |
+| __Constraints__ | None          | Rules applied for input in _create (C)_ and _update (U)_ context. |
 | __Header__      | Label ? Name  | Name use in header for input in _index (I)_ context. |
 | __Align__       | text=left, number=right | Align for input in _index (I)_ context. |
 | __TypeShow__    | text          | Input Type used in _index (I)_ and _read (R)_ context. |
