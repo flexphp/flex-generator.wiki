@@ -14,7 +14,7 @@ To request by WebServer:
 
 - [__Controller__](Controllers) It use:
     - [__Request Message__](Request-Messages)
-    - [__Repository__](Repositories) It use:
+    - [__Repository__](Repositories)
     - [__Use Case__](Use-Cases) It use:
         - [__Constraint__](Constraints)
         - [__Entity__](Entities)
@@ -24,7 +24,7 @@ To calls by console (or terminal):
 
 - [__Command__](Commands) It use:
     - [__Request Message__](Request-Messages)
-    - [__Repository__](Repositories) It use:
+    - [__Repository__](Repositories)
     - [__Use Case__](Use-Cases) It use:
         - [__Constraint__](Constraints)
         - [__Entity__](Entities)
