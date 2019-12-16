@@ -14,7 +14,7 @@ All it's starts with a spreadsheet (.xlsx or .ods that's not matters) you need a
     - [__Use Case__](Use-Cases) It use:
         - [__Request Message__](Request-Messages)
         - [__Repository__](Repositories) It use:
-            - [__Constraint__](Constraint)
+            - [__Constraint__](Constraints)
             - [__Entity__](Entities)
         - [__Response Message__](Response-Messages)
 
