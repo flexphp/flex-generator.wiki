@@ -16,8 +16,9 @@ Available:
 
 | Rule         | Allowed values                                                                | Input Type      |
 |--------------|-------------------------------------------------------------------------------|-----------------|
-| `pk`         | Set as Primary Key. True and false bool, 'true' or 'false' as string.         | all             |
-| `fk`         | Set as Foreing Key. 'table', 'table,name', 'table,name,id'                    | all             |
+| `pk`         | Set as [P]rimary [K]ey. True and false bool, 'true' or 'false' as string.     | all             |
+| `auto`       | Set as [A]uto-[I]ncremental. True and false bool, 'true' or 'false' as string.| all             |
+| `fk`         | Set as [F]oreing [K]ey. 'table', 'table,name', 'table,name,id'                | all             |
 | `required`   | true and false bool, 'true' or 'false' as string                              | all             |
 | `minlength`  | Zero o positive number                                                        | text            |
 | `maxlength`  | Positive number                                                               | text            |
